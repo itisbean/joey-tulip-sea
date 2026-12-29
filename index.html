@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07060a">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="非官方粉丝作品：郁金香灯海，给容祖儿 AURA 演唱会挥动的灯海页面。Unofficial fan-made tulip light sea.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta property="og:title" content="郁金香灯海">
+  <meta property="og:description" content="非官方粉丝作品 · Unofficial fan-made tulip light sea">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>郁金香灯海 · Tulip Light Sea</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="sea" aria-hidden="true"></canvas>
+    <div id="stick" hidden></div>
+
+    <header class="top">
+      <p class="kicker">AURA · 启德 Kai Tak · 18–24.01.2027</p>
+      <h1>郁金香灯海</h1>
+      <p class="sub">Tulip Light Sea</p>
+      <p class="hint" id="hint">点一下换颜色 · Tap to change colour</p>
+    </header>
+
+    <div class="dock" id="dock">
+      <div class="palettes" role="group" aria-label="色盘 Palettes">
+        <button type="button" class="chip is-on" data-palette="another" aria-pressed="true">
+          <span class="swatch swatch-another" aria-hidden="true"></span>
+          ANOTHER SIDE
+        </button>
+        <button type="button" class="chip" data-palette="pink" aria-pressed="false">
+          <span class="swatch swatch-pink" aria-hidden="true"></span>
+          粉红
+        </button>
+        <button type="button" class="chip" data-palette="white" aria-pressed="false">
+          <span class="swatch swatch-white" aria-hidden="true"></span>
+          白色
+        </button>
+        <button type="button" class="chip" data-palette="rainbow" aria-pressed="false">
+          <span class="swatch swatch-rainbow" aria-hidden="true"></span>
+          彩虹
+        </button>
+        <button type="button" class="chip" data-palette="gold" aria-pressed="false">
+          <span class="swatch swatch-gold" aria-hidden="true"></span>
+          金色
+        </button>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="btn-stick" aria-pressed="false"><b>灯棒模式</b><span>Lightstick</span></button>
+        <button type="button" id="btn-wake" aria-pressed="false"><b>保持亮屏</b><span>Keep awake</span></button>
+        <button type="button" id="btn-full" aria-pressed="false"><b>全屏</b><span>Fullscreen</span></button>
+        <button type="button" id="btn-shake" hidden><b>开启摇一摇</b><span>Enable shake</span></button>
+      </div>
+
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <p class="footer">非官方粉丝作品 Unofficial fan-made, not affiliated with Joey Yung or her label.</p>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
